@@ -73,7 +73,7 @@
 
 [Midjourney 垫图教程1分钟讲解](https://www.xiaohongshu.com/explore/6348a4e6000000000703be11?app_platform=ios&app_version=7.79&share_from_user_hidden=true&type=video&xhsshare=CopyLink&appuid=5fec9d210000000001009b3a&apptime=1679553351)
 
-### [Stable Diffusion](https://stablediffusionweb.com/)
+### [Stable Diffusion](https://yeri.ai/)
 
 [Stable Diffusion 新手入门手册](https://zhuanlan.zhihu.com/p/619120794)
 
